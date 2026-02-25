@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escolha de Pratos</title>
+</head>
+
+<body>
+    <h1>Escolha o seu Prato</h1>
+    <p>Pizza, Hambuguer, Sushi, Salada</p>
+
+    <button onclick="checarPrato()"> Checar Prato</button>
+    <div id="resultado"></div>
+
+    <script>
+        function checarPrato() {
+            let prato = prompt("Digite qual é a sua escolha você prefere: ").toUpperCase();
+            let nome = prompt("Digite o seu nome")
+
+            let seuPrato = " ";
+            switch (prato) {
+                case "PIZZA":
+                    document.write("Escolha certa!");
+                    break;
+
+                case "HAMBUGUER":
+                    document.write("Escolha certa!");
+                    break;
+
+                case "SUSHI":
+                    document.write("Escolha certa!");
+                    break;
+
+                case "SALADA":
+                    document.write("Escolha certa!");
+                    break;
+
+                default:
+                    document.write("Comida não registrado");
+
+            }
+
+            document.getElementById("resultado").innerHTML = 
+            `
+            ${nome}, Parabens pela escolha ${seuPrato}.
+            `;
+
+        }
+    </script>
+
+</body>
+
+</html>
